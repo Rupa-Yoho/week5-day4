@@ -1,0 +1,10 @@
+Name                                                                                                         Stmts   Miss  Cover   Missing
+------------------------------------------------------------------------------------------------------------------------------------------
+C:\Users\Admin\Desktop\training\LLM Application development\week 5\day 4\second half\task1\app\__init__.py       0      0   100%
+C:\Users\Admin\Desktop\training\LLM Application development\week 5\day 4\second half\task1\app\auth.py          21      0   100%
+C:\Users\Admin\Desktop\training\LLM Application development\week 5\day 4\second half\task1\app\config.py        12      0   100%
+C:\Users\Admin\Desktop\training\LLM Application development\week 5\day 4\second half\task1\app\database.py      36      3    92%   40-41, 56
+C:\Users\Admin\Desktop\training\LLM Application development\week 5\day 4\second half\task1\app\llm.py           18     11    39%   14-28, 32
+C:\Users\Admin\Desktop\training\LLM Application development\week 5\day 4\second half\task1\app\main.py          64      4    94%   30-33
+------------------------------------------------------------------------------------------------------------------------------------------
+TOTAL                                                                                                          151     18    88%
